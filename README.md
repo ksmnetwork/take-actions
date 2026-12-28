@@ -10,6 +10,7 @@ if: steps.versions.outputs.tag != steps.versions.outputs...*
 #### How we are doing today... any UPDATES?
 | Date | Polkadot | NodeA | Action | NodeB | Action | IsDraft | IsPrerelease
 :--- | :--- | :--- | :--- | :--- | :--- | :--- | :---
+| 2026-12-28 07:37:16 | v1.0.0 | v | UPDATE! | v | UPDATE! | false | false
 | 2026-12-27 06:45:47 | v1.0.0 | v | UPDATE! | v | UPDATE! | false | false
 | 2026-12-26 06:53:58 | v1.0.0 | v | UPDATE! | v | UPDATE! | false | false
 | 2026-12-24 06:56:00 | v1.0.0 | v | UPDATE! | v | UPDATE! | false | false
